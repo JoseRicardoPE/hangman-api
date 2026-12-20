@@ -11,7 +11,10 @@ import {
 } from '@nestjs/swagger'
 import { ApiQuery } from '@nestjs/swagger';
 
-@Controller('words')
+@Controller({
+    path: 'words',
+    version: '1',
+})
 export class WordsController {
 
     constructor(private readonly wordsService: WordsService) { }
